@@ -1,0 +1,97 @@
+/* variables css */
+:root {
+  --color-main: #14B8A6; 
+
+  --primary-100: #DBEAFE;
+  --primary-200: #BFDBFE;
+  --primary-300: #93C5FD;
+  --primary-400: #60A5FA;
+  --primary-500: #2563EB;
+  --primary-600: #1D4ED8;
+  --primary-700: #1E40AF;
+  --primary-800: #1E3A8A;
+  --primary-900: #172554;
+  --primary-950: #0B1120;
+} 
+
+
+/* Estilos inicales */
+
+html{
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+
+*,
+*::after,
+::before{
+    box-sizing: inherit;
+    text-decoration: none;
+}
+
+body{
+      font-family: "Roboto", sans-serif;
+      font-size: 1.4rem;
+      background-color: var(--primary-100);
+      color: var(--primary-950);
+}
+
+@media (min-width: 768px){
+     body{
+        font-size: 1.6rem;
+     }
+}
+
+h1, h2 ,h3{
+    font-weight: 700;
+}
+
+h4, h6 ,h6{
+    font-weight: 500;
+}
+
+img{
+    display: block;
+    width: 100%;
+}
+
+i{
+    font-size: 2rem;
+}
+
+a{
+    text-decoration: none;
+    color: var(--primary-900);
+    font-weight: 500;
+}
+
+/* Utilidades */
+
+[class$="__container"]{
+    width: 100%;
+    max-width: 120rem;
+    padding: 1rem;
+    margin: 0 auto;
+}
+
+[class$="__title2"]{
+    text-align: center;
+    font-size: 3rem;
+    padding: 0 1rem;
+}
+
+@media (min-width: 992px){
+    [class$="__title2"]{
+    font-size: 4.5rem;  
+    }
+}
+
+[class$="__title2-color"]{
+   color: var(--color-main);
+}
+
+[class$="__desc1"]{
+    text-align: center;
+    color: var(--primary-800);
+    padding: 0 1rem;
+}

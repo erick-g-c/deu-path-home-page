@@ -1,0 +1,46 @@
+.education{
+    padding: 4rem 0;
+    width: 100%;
+}
+
+.education__content{
+    display: grid;
+    gap: 2rem;
+    padding-top: 3rem;
+}
+
+.education__items{
+    padding: 3rem 2rem;
+    background-color: var(--primary-200);
+    text-align: center;
+    border-radius: 0.7rem;
+    border-top: 0.3rem solid var(--color-main);
+}
+
+.education__icon{
+    display: inline-block;
+    font-size: 6rem;
+    margin-bottom: 1rem;
+}
+
+.education__items-title{
+    font-size: 2rem;
+    margin: 0;
+    color: var(--primary-700);
+}
+
+.education__items-desc{
+    color: var(--primary-600);
+}
+
+@media (min-width: 768px){
+    .education__content{
+        display: flex;
+    }
+     .education__items{
+        transition-duration: 0.5s;
+     }
+     .education__items:hover{
+        transform: translateY(-1.5rem) scaleY(1.1);
+     }
+}

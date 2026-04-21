@@ -1,0 +1,140 @@
+.plans{
+    padding: 4rem 0;
+}
+
+.plans__container{
+    margin-top: 3rem;
+    padding: 1rem 4rem;
+    display: grid;
+    gap: 2rem;
+}
+
+.plan{
+    background-color: var(--primary-200);
+    padding: 3rem 2rem;
+    border-radius: 1.5rem;
+    display: grid;
+    align-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.plan__title{
+    font-size: 1.8rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+.plan__price{
+    margin: 1rem 0;
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: var(--primary-700);
+}
+
+.plan__billing{
+    margin: 0;
+    color: var(--primary-500);
+}
+
+.plan__features{
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 1rem;
+}
+
+.plan__feature{
+    display: flex;
+    align-items: center;
+}
+
+.plan__feature--disabled{
+    color: var(--primary-500);
+}
+
+.plan__button{
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--primary-700);
+    border: 0.2rem solid var(--color-main);
+    border-radius: 1rem;
+    color: var(--color-main);
+    box-shadow: 0 1px 3px var(--color-main);
+
+}
+    .plan__button:hover{
+        box-shadow: none;
+    }
+
+    .plan__button--expert{
+        background-color: var(--color-main);
+        border-color: var(--primary-700);
+        color: var(--primary-700);
+        box-shadow: 0 1px 3px var(--primary-700);
+    }
+
+    .plan__payment{
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 1re;
+        background-color: var(--primary-300);
+        border-radius: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .plan__payment-icon{
+        font-size: 3rem;
+        color: var(--primary-800);
+    }
+
+    .plan__payment-details{
+        margin: 0;
+        color: var(--primary-600);
+        font-size: 1.3rem;
+    }
+
+    .plan__payment-highlight{
+        color: var(--primary-950);
+        font-weight: 700;
+    }
+
+    .plan--exper{
+        border: 0.1rem solid var(--primary-700);
+    }
+
+    .plan__saving{
+        font-size: 1.2rem;
+        width: 13rem;
+        background-color: var(--primary-700);
+        color: var(--primary-300);
+        text-align: center;
+        padding: 0.5rem;
+        border-radius: 1rem;
+        text-transform: uppercase;
+        margin-top: -4.5rem;
+    }
+
+    .plan__savings{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+@media (min-width: 768px){
+    .plans__container{
+        grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    }
+}
+
+@media (min-width: 1200px){
+    .plans__container{
+        padding: 6rem 4rem;
+    }
+    .plan--exper{
+        transform: scale(1.08);
+        margin: 0 1rem;
+
+    }
+}

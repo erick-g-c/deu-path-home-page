@@ -1,0 +1,16 @@
+@import url(base.css);
+
+@import url(header/header.css);
+@import url(header/header__navbar.css);
+@import url(header/header__intro.css);
+
+@import url(ovewvew/overvew__stats.css);
+@import url(ovewvew/overvew__education.css);
+
+@import url(course/course.css);
+
+@import url(planes/planes.css);
+
+@import url(testimoniales/testimoniales.css);
+
+@import url(footer/footer.css);
